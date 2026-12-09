@@ -6,6 +6,7 @@ tableOfContents: false
 import { Aside, LinkButton } from "@astrojs/starlight/components";
 
 import IconHeader from "~/components/IconHeader.astro";
+import LinuxButtons from "~/components/LinuxButtons.astro";
 
 import DebianIcon from "~/assets/debian.svg";
 import FedoraIcon from "~/assets/fedora.svg";
@@ -48,7 +49,7 @@ Open the Discover app, search for Equibop and install it. To run it in game mode
     deb (Debian / Ubuntu / Pop!_OS / Linux Mint)
 </IconHeader>
 
-Download the right deb package and double click it to install.
+Download the right deb package and double click it to install. This package supports auto-updates.
 
 <LinkButton href="https://github.com/Equicord/Equibop/releases/latest" data-filename="equibop_VERSION_amd64.deb">x64 Download</LinkButton>
 <LinkButton href="https://github.com/Equicord/Equibop/releases/latest" data-filename="equibop_VERSION_arm64.deb">arm64 Download</LinkButton>
@@ -57,7 +58,7 @@ Download the right deb package and double click it to install.
     rpm (Fedora / Red Hat / Nobara / Ultramarine)
 </IconHeader>
 
-Download the right rpm package and double click it to install.
+Download the right rpm package and double click it to install. This package supports auto-updates.
 
 <LinkButton href="https://github.com/Equicord/Equibop/releases/latest" data-filename="equibop-VERSION.x86_64.rpm">x64 Download</LinkButton>
 <LinkButton href="https://github.com/Equicord/Equibop/releases/latest" data-filename="equibop-VERSION.aarch64.rpm">arm64 Download</LinkButton>
@@ -76,7 +77,7 @@ Use **equibop-bin** for a prebuilt package or **equibop-git** to build the devel
     AppImage (Universal)
 </IconHeader>
 
-See [this guide](https://discourse.appimage.org/t/how-to-run-an-appimage/80) for how to run an AppImage.
+See [this guide](https://discourse.appimage.org/t/how-to-run-an-appimage/80) for how to run an AppImage. The AppImage supports auto-updates.
 
 <LinkButton href="https://github.com/Equicord/Equibop/releases/latest" data-filename="Equibop-VERSION.AppImage">x64 Download</LinkButton>
 <LinkButton href="https://github.com/Equicord/Equibop/releases/latest" data-filename="Equibop-VERSION-arm64.AppImage">arm64 Download</LinkButton>
